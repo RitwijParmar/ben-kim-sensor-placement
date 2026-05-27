@@ -1,0 +1,11 @@
+{
+  "n_seeds": 10,
+  "positive_mean_delta": 8,
+  "avg_mean_delta": 0.002023557549299415,
+  "min_mean_delta": -0.000562607193870357,
+  "max_mean_delta": 0.00461509797926829,
+  "positive_worst_quartile_delta": 8,
+  "avg_worst_quartile_delta": 0.0011906973059155,
+  "min_worst_quartile_delta": -0.004945785749253528,
+  "max_worst_quartile_delta": 0.004776252757307087
+}

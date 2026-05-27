@@ -1,0 +1,51 @@
+{
+  "config": {
+    "seed": 17,
+    "n_train": 450,
+    "n_test": 1400,
+    "n_candidates": 81,
+    "n_risk_samples": 64,
+    "n_eval_samples": 24,
+    "k_sensors": 5,
+    "y_min": -10.0,
+    "y_max": 10.0,
+    "theta_clip": 0.95,
+    "sigma_s0": 0.1,
+    "sigma_theta0": 0.015,
+    "alpha_train": 0.42,
+    "beta_train": 0.045,
+    "sensor_range": 1.65,
+    "p_max": 0.86,
+    "output_dir": "results"
+  },
+  "sensor_locations": {
+    "uniform": [
+      -8.0,
+      -4.0,
+      0.0,
+      4.0,
+      8.0
+    ],
+    "mean_greedy": [
+      -1.75,
+      -6.0,
+      4.0,
+      -1.0,
+      -5.75
+    ],
+    "risk_aware": [
+      -1.75,
+      -5.75,
+      4.0,
+      -0.75,
+      -6.25
+    ]
+  },
+  "figure_paths": {
+    "geometry": "results/figures/geometry_selected_sensors.png",
+    "performance": "results/figures/performance_vs_drift.png",
+    "risk_margin": "results/figures/risk_margin_vs_drift.png",
+    "uncertainty": "results/figures/representation_uncertainty.png"
+  },
+  "results_csv": "results/results_table.csv"
+}
