@@ -1,12 +1,4 @@
-"""Toy uncertainty-aware barrier sensor placement simulation.
 
-This script intentionally implements a simplified model inspired by
-Kim et al., "Near-optimal Sensor Placement for Detecting Stochastic
-Target Trajectories in Barrier Coverage Systems." It preserves set-based
-detection failure and greedy placement, but it does not reproduce the
-paper's exact Cox line process, INLA intensity estimation, or nonlinear
-refinement pipeline.
-"""
 
 from __future__ import annotations
 
